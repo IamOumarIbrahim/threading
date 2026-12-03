@@ -3,6 +3,7 @@
 # Filography: A Revisited Technique for Digital Imagery
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Download paper (PDF)](https://img.shields.io/badge/Download-Paper%20(PDF)-red?logo=adobeacrobatreader&logoColor=white)](https://github.com/IamOumarIbrahim/threading/raw/main/paper_mathai/main.pdf)
 
 **Oumar Ibrahim**, **Mohamad Khairy**, **Mir Umer Jarwar** and **Anugrah Shaju**
 *University of Sharjah, Sharjah, UAE*
